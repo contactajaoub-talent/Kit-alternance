@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kit Alternance 90 Jours — TalentiQues</title>
+<meta name="description" content="Le système complet pour structurer votre recherche d'alternance avec méthode, clarté et professionnalisme. 34€ — accès immédiat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+:root{
+  --blue:#0683C9;--blue-dark:#056BA5;--blue-light:#3DA1DB;--blue-deeper:#044D78;
+  --bg:#FFFFFF;--bg-alt:#F4FAFF;--bg-alt2:#EAF4FF;
+  --text:#0B1A2F;--text-sub:#4A607A;--text-muted:#7A90A8;
+  --border:rgba(6,131,201,0.12);--border-hover:rgba(6,131,201,0.28);
+  --card:#FFFFFF;--shadow:0 2px 16px rgba(6,131,201,0.07);--shadow-hover:0 8px 32px rgba(6,131,201,0.14);
+  --slate:#8B97A8;--white:#FFFFFF;--navy:#0B1A2F;
+  --radius:14px;--radius-lg:20px;--radius-xl:28px;
+  --transition:0.35s cubic-bezier(0.4,0,0.2,1);--max-w:1200px;
+  --font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+}
+body{font-family:var(--font);color:var(--text);background:var(--bg);line-height:1.65;font-size:16px;overflow-x:hidden}
+body::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse 80% 60% at 10% 20%,rgba(6,131,201,0.05) 0%,transparent 60%),radial-gradient(ellipse 60% 50% at 90% 80%,rgba(6,131,201,0.04) 0%,transparent 60%);pointer-events:none;z-index:0}
+body>*{position:relative;z-index:1}
+a{text-decoration:none;color:inherit}ul{list-style:none}img{max-width:100%;display:block}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* HEADER */
+.header{position:fixed;top:0;left:0;right:0;z-index:1003;background:rgba(255,255,255,0.9);backdrop-filter:blur(24px);border-bottom:1px solid var(--border);transition:var(--transition)}
+.header.scrolled{box-shadow:0 2px 24px rgba(6,131,201,0.1)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;max-width:var(--max-w);margin:0 auto;padding:0 24px;height:72px}
+.logo{display:flex;align-items:baseline;gap:8px}
+.logo-brand{font-size:22px;font-weight:800;color:var(--blue);letter-spacing:-0.5px}
+.logo-kit{font-size:12px;font-weight:500;color:var(--text-muted);padding:3px 10px;border-radius:20px;border:1px solid var(--border);background:var(--bg-alt)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-size:14px;font-weight:500;color:var(--text-sub);transition:var(--transition)}
+.nav-links a:hover{color:var(--blue)}
+.nav-cta{background:var(--blue)!important;color:var(--white)!important;padding:10px 22px;border-radius:10px;font-size:14px!important;font-weight:700!important;transition:var(--transition);border:none;cursor:pointer;font-family:var(--font)}
+.nav-cta:hover{background:var(--blue-dark)!important;transform:translateY(-1px);box-shadow:0 4px 20px rgba(6,131,201,0.35)!important}
+.mobile-toggle{display:none;background:none;border:none;cursor:pointer;width:44px;height:44px;flex-direction:column;align-items:center;justify-content:center;gap:6px;z-index:1005}
+.mobile-toggle span{display:block;width:24px;height:2px;background:var(--navy);transition:var(--transition);border-radius:2px}
+.mobile-toggle.open span:nth-child(1){transform:rotate(45deg) translate(5.5px,5.5px)}
+.mobile-toggle.open span:nth-child(2){opacity:0}
+.mobile-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(5.5px,-5.5px)}
+.mobile-overlay{position:fixed;inset:0;background:rgba(11,26,47,0.35);z-index:1001;opacity:0;visibility:hidden;transition:opacity 0.3s,visibility 0.3s}
+.mobile-overlay.active{opacity:1;visibility:visible}
+.mobile-menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:var(--white);padding:100px 32px 40px;z-index:1004;display:flex;flex-direction:column;transform:translateX(100%);transition:transform 0.4s cubic-bezier(0.4,0,0.2,1);box-shadow:-8px 0 32px rgba(6,131,201,0.12);border-left:1px solid var(--border)}
+.mobile-menu.active{transform:translateX(0)}
+.mobile-menu a,.mobile-menu button{display:block;padding:18px 0;font-size:17px;font-weight:600;color:var(--text);border-bottom:1px solid var(--border);transition:var(--transition);background:none;border-left:none;border-right:none;border-top:none;text-align:left;width:100%;cursor:pointer;font-family:var(--font)}
+.mobile-menu .nav-cta{display:block;margin-top:28px;text-align:center;border:none;background:var(--blue)!important;color:var(--white)!important;padding:16px 32px;border-radius:12px;font-size:16px!important;font-weight:700!important}
+
+/* HERO */
+.hero{padding:160px 0 100px;position:relative;overflow:hidden;background:linear-gradient(160deg,#FFFFFF 0%,var(--bg-alt) 55%,#FFFFFF 100%)}
+.hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(6,131,201,0.1) 1.5px,transparent 1.5px);background-size:36px 36px;mask-image:radial-gradient(ellipse 80% 70% at 50% 50%,black 20%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 50%,black 20%,transparent 70%)}
+.hero::after{content:'';position:absolute;top:-100px;right:-60px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(6,131,201,0.08) 0%,transparent 65%);filter:blur(50px);pointer-events:none}
+.hero-inner{max-width:var(--max-w);margin:0 auto;padding:0 24px;position:relative;z-index:2;text-align:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--blue);margin-bottom:24px;padding:7px 18px;border-radius:40px;background:rgba(6,131,201,0.08);border:1px solid rgba(6,131,201,0.18)}
+.hero-eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--blue)}
+50%{opacity:.5;transform:scale(1.3)}}
+.hero h1{font-size:clamp(28px,4.5vw,56px);font-weight:800;line-height:1.1;color:var(--text);margin:0 auto 22px;letter-spacing:-0.03em;max-width:860px}
+.hero h1 .accent{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-light) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p.sub{font-size:17px;line-height:1.75;color:var(--text-sub);margin:0 auto 36px;max-width:660px}
+.hero-price{display:inline-flex;align-items:center;gap:20px;padding:16px 28px;background:var(--white);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);margin-bottom:36px}
+.hp-left{text-align:left}
+.hp-old{font-size:13px;color:var(--text-muted);text-decoration:line-through}
+.hp-label{font-size:12px;color:var(--text-muted);margin-top:2px}
+.hp-price{font-size:46px;font-weight:800;color:var(--blue);letter-spacing:-0.04em;line-height:1}
+.hp-price span{font-size:22px;font-weight:500;color:var(--text-muted)}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-bottom:40px}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:var(--white);padding:16px 36px;border-radius:12px;font-size:15px;font-weight:700;transition:var(--transition);border:none;cursor:pointer;box-shadow:0 4px 24px rgba(6,131,201,0.3);font-family:var(--font)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(6,131,201,0.45)}
+.btn-secondary{display:inline-flex;align-items:center;gap:8px;background:rgba(6,131,201,0.06);color:var(--text);padding:16px 36px;border-radius:12px;font-size:15px;font-weight:600;border:1px solid var(--border);cursor:pointer;transition:var(--transition)}
+.btn-secondary:hover{background:rgba(6,131,201,0.12);border-color:var(--border-hover)}
+.hero-trust{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.trust-item{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--text-sub)}
+.trust-item svg{width:16px;height:16px;color:var(--blue);flex-shrink:0}
+
+/* SECTION */
+.section{padding:96px 0}
+.section-eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--blue);margin-bottom:12px;text-align:center}
+.section-title{font-size:clamp(26px,3.5vw,42px);font-weight:800;color:var(--text);text-align:center;line-height:1.2;margin-bottom:14px;letter-spacing:-0.03em}
+.section-sub{font-size:17px;color:var(--text-sub);text-align:center;max-width:680px;margin:0 auto 56px;line-height:1.75}
+.alt{background:linear-gradient(180deg,var(--bg-alt) 0%,var(--bg) 100%)}
+.alt2{background:linear-gradient(180deg,var(--bg) 0%,var(--bg-alt) 100%)}
+
+/* STATS */
+.stats-bar{padding:52px 0;background:var(--bg-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat-card{text-align:center;padding:24px 16px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);transition:var(--transition)}
+.stat-card:hover{box-shadow:var(--shadow-hover);border-color:var(--border-hover);transform:translateY(-3px)}
+.stat-val{font-size:26px;font-weight:800;color:var(--blue);margin-bottom:4px;letter-spacing:-0.02em}
+.stat-lbl{font-size:13px;color:var(--text-muted);line-height:1.4}
+
+/* APPROCHE */
+.approche-wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.approche-eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--blue);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.approche-eyebrow::before{content:'';display:inline-block;width:28px;height:2px;background:var(--blue);border-radius:2px;flex-shrink:0}
+.approche-left h2{font-size:clamp(22px,2.5vw,32px);font-weight:800;color:var(--text);line-height:1.25;letter-spacing:-.03em;margin-bottom:12px}
+.approche-left h2 em{font-style:normal;color:var(--blue)}
+.approche-intro{font-size:15px;color:var(--text-sub);line-height:1.8;margin-bottom:32px}
+.steps-list{display:flex;flex-direction:column;gap:0}
+.step-item{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--border)}
+.step-item:last-child{border-bottom:none}
+.step-num{width:38px;height:38px;border-radius:50%;background:rgba(6,131,201,0.08);border:1.5px solid rgba(6,131,201,0.2);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--blue);flex-shrink:0}
+.step-body h4{font-size:14px;font-weight:700;color:var(--text);margin-bottom:2px}
+.step-body p{font-size:13px;color:var(--text-muted);line-height:1.5}
+
+/* PILLAR CARDS (right) */
+.approche-right{display:flex;flex-direction:column;gap:16px}
+.pillar-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px 26px;box-shadow:var(--shadow);display:flex;align-items:flex-start;gap:20px;transition:box-shadow .25s,border-color .25s,transform .25s}
+.pillar-card:hover{box-shadow:var(--shadow-hover);border-color:var(--border-hover);transform:translateY(-2px)}
+.pillar-icon-wrap{width:52px;height:52px;border-radius:14px;background:rgba(6,131,201,0.07);border:1px solid rgba(6,131,201,0.14);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pillar-icon-wrap svg{width:22px;height:22px;color:var(--blue)}
+.pillar-body{}
+.pillar-num{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--blue);margin-bottom:5px}
+.pillar-body h3{font-size:16px;font-weight:800;color:var(--text);margin-bottom:5px;letter-spacing:-.02em}
+.pillar-body p{font-size:13px;color:var(--text-sub);line-height:1.6}
+
+@media(max-width:1024px){.approche-wrap{grid-template-columns:1fr;gap:48px}}
+@media(max-width:768px){.approche-wrap{gap:36px}.pillar-card{padding:22px 18px}}
+
+/* PROBLEM */
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.problem-items{display:flex;flex-direction:column;gap:9px;margin-bottom:24px}
+.problem-item{display:flex;align-items:flex-start;gap:11px;padding:12px 15px;background:var(--card);border:1px solid var(--border);border-radius:11px;font-size:14px;color:var(--text-sub);line-height:1.5;box-shadow:var(--shadow);transition:var(--transition)}
+.problem-item:hover{box-shadow:var(--shadow-hover);border-color:var(--border-hover)}
+.problem-item svg{width:16px;height:16px;color:#E8915A;flex-shrink:0;margin-top:1px}
+.insight{font-size:15px;font-style:italic;color:var(--text);line-height:1.75;padding:18px 22px;border-left:3px solid var(--blue);background:rgba(6,131,201,0.05);border-radius:0 var(--radius) var(--radius) 0}
+.solution-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.sol-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-align:center;box-shadow:var(--shadow);transition:var(--transition)}
+.sol-card:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px);border-color:var(--border-hover)}
+.sol-card svg{width:24px;height:24px;color:var(--blue);margin:0 auto 9px}
+.sol-card h3{font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px}
+.sol-card p{font-size:11px;color:var(--text-muted);line-height:1.5}
+
+/* KIT GRID */
+.kit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.kit-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px 20px;box-shadow:var(--shadow);transition:var(--transition);position:relative;overflow:hidden}
+.kit-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--blue-light));opacity:0;transition:var(--transition)}
+.kit-card:hover{box-shadow:var(--shadow-hover);border-color:var(--border-hover);transform:translateY(-4px)}
+.kit-card:hover::before{opacity:1}
+.kit-icon{width:44px;height:44px;border-radius:10px;background:rgba(6,131,201,0.08);border:1px solid rgba(6,131,201,0.15);display:flex;align-items:center;justify-content:center;margin-bottom:13px}
+.kit-icon svg{width:19px;height:19px;color:var(--blue)}
+.kit-card h3{font-size:14px;font-weight:700;color:var(--text);margin-bottom:7px}
+.kit-card p{font-size:13px;color:var(--text-sub);line-height:1.6}
+.kit-bonus-badge{display:inline-flex;align-items:center;gap:4px;background:var(--blue);color:var(--white);padding:3px 9px;border-radius:20px;font-size:10px;font-weight:700;margin-bottom:9px;text-transform:uppercase;letter-spacing:0.06em}
+
+/* ALLOWS */
+.allows-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.allow-item{display:flex;align-items:center;gap:9px;padding:11px 14px;background:var(--card);border:1px solid var(--border);border-radius:9px;font-size:14px;color:var(--text-sub);box-shadow:var(--shadow);transition:var(--transition)}
+.allow-item:hover{border-color:var(--border-hover);box-shadow:var(--shadow-hover)}
+.allow-item svg{width:14px;height:14px;color:var(--blue);flex-shrink:0}
+
+/* FOR WHO */
+.fw-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fw-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.fw-card h3{font-size:14px;font-weight:700;color:var(--text);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.fw-card h3 svg{width:16px;height:16px;color:var(--blue)}
+.fw-list{display:flex;flex-direction:column;gap:8px}
+.fw-list li{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--text-sub)}
+.fw-list li svg{width:13px;height:13px;flex-shrink:0;margin-top:2px}
+.tip-box{margin-top:14px;padding:11px 13px;background:rgba(6,131,201,0.06);border:1px solid rgba(6,131,201,0.15);border-radius:9px;font-size:13px;color:var(--text-sub);line-height:1.6}
+.tip-box a{color:var(--blue);font-weight:600}
+
+/* PRICING */
+.pricing-center{max-width:500px;margin:0 auto}
+.pricing-card{background:var(--card);border:2px solid var(--blue);border-radius:var(--radius-xl);padding:44px 36px;text-align:center;box-shadow:0 8px 48px rgba(6,131,201,0.13);position:relative;overflow:hidden}
+.pricing-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--blue-light))}
+.pricing-tag{display:inline-flex;align-items:center;gap:5px;background:rgba(6,131,201,0.08);border:1px solid rgba(6,131,201,0.2);border-radius:20px;padding:5px 13px;font-size:11px;font-weight:700;color:var(--blue);margin-bottom:16px;text-transform:uppercase;letter-spacing:0.06em}
+.pricing-card h2{font-size:20px;font-weight:800;color:var(--text);margin-bottom:5px;letter-spacing:-0.02em}
+.pricing-card .psub{font-size:13px;color:var(--text-sub);margin-bottom:20px}
+.price-old-l{font-size:14px;color:var(--text-muted);text-decoration:line-through;margin-bottom:3px}
+.price-main{font-size:64px;font-weight:800;color:var(--blue);letter-spacing:-0.04em;line-height:1}
+.price-main span{font-size:26px;font-weight:500;color:var(--text-muted)}
+.price-note{font-size:12px;color:var(--text-muted);margin-bottom:24px;margin-top:3px}
+.feat-list{text-align:left;margin:0 0 24px;display:flex;flex-direction:column;gap:9px}
+.feat-line{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--text-sub)}
+.feat-line svg{width:14px;height:14px;color:var(--blue);flex-shrink:0}
+.btn-big{display:block;width:100%;background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:var(--white);padding:16px 24px;border-radius:12px;font-size:15px;font-weight:700;transition:var(--transition);border:none;cursor:pointer;box-shadow:0 4px 24px rgba(6,131,201,0.28);font-family:var(--font);margin-bottom:10px}
+.btn-big:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(6,131,201,0.45)}
+.secure-note{display:flex;align-items:center;justify-content:center;gap:5px;font-size:11px;color:var(--text-muted)}
+.secure-note svg{width:11px;height:11px}
+
+/* VALUE GRID */
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.val-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-align:center;box-shadow:var(--shadow);transition:var(--transition)}
+.val-card:hover{box-shadow:var(--shadow-hover);border-color:var(--border-hover)}
+.val-card svg{width:22px;height:22px;color:var(--blue);margin:0 auto 9px}
+.val-card h3{font-size:13px;font-weight:700;color:var(--text);margin-bottom:4px}
+.val-card p{font-size:11px;color:var(--text-muted);line-height:1.5}
+
+/* WHY NOW */
+.why-now{background:linear-gradient(135deg,rgba(6,131,201,0.06),rgba(6,131,201,0.02));border:1px solid rgba(6,131,201,0.15);border-radius:var(--radius-lg);padding:40px;max-width:780px;margin:0 auto;text-align:center}
+.why-now h2{font-size:clamp(20px,2.5vw,28px);font-weight:800;color:var(--text);margin-bottom:14px;letter-spacing:-0.02em}
+.why-now p{font-size:16px;color:var(--text-sub);line-height:1.8;margin-bottom:12px}
+
+/* FAQ */
+.faq-list{max-width:780px;margin:0 auto}
+.faq-item{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:9px;overflow:hidden;background:var(--card);box-shadow:var(--shadow);transition:var(--transition)}
+.faq-item:hover{border-color:var(--border-hover)}
+.faq-item.active{border-color:rgba(6,131,201,0.28);background:rgba(6,131,201,0.02)}
+.faq-q{width:100%;padding:19px 20px;background:transparent;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-family:var(--font);font-size:15px;font-weight:700;color:var(--text);text-align:left;gap:16px}
+.faq-q svg{width:17px;height:17px;color:var(--blue);transition:var(--transition);flex-shrink:0}
+.faq-item.active .faq-q svg{transform:rotate(180deg)}
+.faq-ans{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.faq-ans-inner{padding:0 20px 17px;font-size:14px;color:var(--text-sub);line-height:1.75}
+
+/* FINAL CTA */
+.final-cta{padding:88px 0;background:linear-gradient(135deg,#044D78 0%,#056BA5 40%,#0683C9 100%);position:relative;overflow:hidden}
+.final-cta::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(255,255,255,0.06) 0%,transparent 50%),radial-gradient(circle at 80% 70%,rgba(255,255,255,0.04) 0%,transparent 50%)}
+.final-cta-inner{text-align:center;position:relative;z-index:2}
+.final-cta .seyb{color:rgba(255,255,255,0.6)}
+.final-cta h2{font-size:clamp(24px,3.5vw,42px);font-weight:800;color:#fff;line-height:1.2;margin-bottom:14px;letter-spacing:-0.03em}
+.final-cta p.sub{font-size:17px;color:rgba(255,255,255,0.7);max-width:540px;margin:0 auto 32px;line-height:1.75}
+.final-price{display:flex;flex-direction:column;align-items:center;gap:5px;margin-bottom:26px}
+.final-price .old{font-size:15px;color:rgba(255,255,255,0.4);text-decoration:line-through}
+.final-price .main{font-size:54px;font-weight:800;color:#fff;letter-spacing:-0.04em;line-height:1}
+.final-price .main span{font-size:22px;font-weight:500;color:rgba(255,255,255,0.6)}
+.final-price .note{font-size:13px;color:rgba(255,255,255,0.45)}
+.btn-white{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#044D78;padding:16px 44px;border-radius:12px;font-size:16px;font-weight:700;transition:var(--transition);border:none;cursor:pointer;box-shadow:0 4px 20px rgba(0,0,0,0.15);font-family:var(--font)}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,0.22)}
+
+/* CONTACT */
+.contact-sec{padding:64px 0;border-top:1px solid var(--border)}
+.contact-inner{text-align:center;max-width:560px;margin:0 auto}
+.contact-inner h2{font-size:26px;font-weight:800;color:var(--text);margin-bottom:10px}
+.contact-inner p{font-size:15px;color:var(--text-sub);line-height:1.7;margin-bottom:22px}
+.contact-methods{display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+.c-method{display:flex;align-items:center;gap:8px;padding:11px 17px;background:var(--card);border:1px solid var(--border);border-radius:11px;font-size:14px;font-weight:600;color:var(--text);box-shadow:var(--shadow);transition:var(--transition)}
+.c-method:hover{border-color:var(--blue);background:rgba(6,131,201,0.05)}
+.c-method svg{width:15px;height:15px;color:var(--blue)}
+
+/* FOOTER */
+.footer{padding:44px 0 26px;background:var(--navy);border-top:1px solid rgba(255,255,255,0.06)}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:32px}
+.footer-brand .f-logo{font-size:18px;font-weight:800;color:var(--blue);margin-bottom:3px}
+.footer-brand .f-sub{font-size:11px;color:rgba(255,255,255,0.35);margin-bottom:9px}
+.footer-brand p{font-size:13px;line-height:1.7;color:rgba(255,255,255,0.38);max-width:240px}
+.footer-col h4{font-size:11px;font-weight:700;color:rgba(255,255,255,0.38);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:11px}
+.footer-col a{display:block;font-size:13px;color:rgba(255,255,255,0.35);margin-bottom:7px;transition:var(--transition)}
+.footer-col a:hover{color:var(--blue-light)}
+.footer-bottom{padding-top:18px;border-top:1px solid rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:space-between;font-size:12px;color:rgba(255,255,255,0.25)}
+
+/* MODAL */
+.modal-bd{position:fixed;inset:0;background:rgba(11,26,47,0.6);backdrop-filter:blur(12px);z-index:2000;opacity:0;visibility:hidden;transition:opacity 0.35s,visibility 0.35s;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal-bd.active{opacity:1;visibility:visible}
+.modal-box{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-xl);padding:42px 38px;max-width:600px;width:100%;position:relative;box-shadow:0 24px 80px rgba(6,131,201,0.14);transform:translateY(20px);transition:transform 0.35s cubic-bezier(0.4,0,0.2,1);max-height:90vh;overflow-y:auto}
+.modal-bd.active .modal-box{transform:translateY(0)}
+.modal-close{position:absolute;top:15px;right:15px;background:var(--bg-alt);border:1px solid var(--border);border-radius:50%;width:31px;height:31px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:var(--transition);color:var(--text-muted)}
+.modal-close:hover{background:rgba(6,131,201,0.08)}
+.modal-tag{display:inline-flex;align-items:center;gap:5px;background:rgba(6,131,201,0.08);border:1px solid rgba(6,131,201,0.2);border-radius:24px;padding:5px 13px;font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:11px}
+.modal-title{font-size:19px;font-weight:800;color:var(--text);margin-bottom:4px;letter-spacing:-0.02em}
+.modal-subtitle{font-size:13px;color:var(--text-sub);margin-bottom:18px;line-height:1.6}
+.modal-hr{height:1px;background:var(--border);margin-bottom:16px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.fg{display:flex;flex-direction:column;gap:4px;margin-bottom:11px}
+.fg label{font-size:11px;font-weight:600;color:var(--text-sub);letter-spacing:0.03em;text-transform:uppercase}
+.fg label .r{color:var(--blue);margin-left:2px}
+.fc{background:var(--bg-alt);border:1px solid var(--border);border-radius:9px;padding:9px 12px;font-size:13px;color:var(--text);font-family:var(--font);transition:var(--transition);outline:none;width:100%}
+.fc::placeholder{color:var(--text-muted)}
+.fc:focus{border-color:var(--blue);background:rgba(6,131,201,0.03);box-shadow:0 0 0 3px rgba(6,131,201,0.08)}
+select.fc{-webkit-appearance:none;appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238B97A8' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+select.fc option{background:var(--white);color:var(--text)}
+.modal-submit{width:100%;background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:var(--white);padding:14px 24px;border-radius:11px;font-size:15px;font-weight:700;border:none;cursor:pointer;font-family:var(--font);transition:var(--transition);margin-top:5px;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 4px 20px rgba(6,131,201,0.28)}
+.modal-submit:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(6,131,201,0.45)}
+.modal-submit:disabled{opacity:0.6;cursor:not-allowed;transform:none}
+.modal-note{font-size:11px;color:var(--text-muted);text-align:center;margin-top:9px;line-height:1.6}
+
+/* FADE */
+.fade-up{opacity:1;transform:translateY(0)}
+
+
+@media(max-width:1024px){.kit-grid,.stats-grid{grid-template-columns:repeat(2,1fr)}.intro-grid,.problem-grid{grid-template-columns:1fr}.value-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.nav-links{display:none}.mobile-toggle{display:flex}.hero{padding:120px 0 72px}.hero h1{font-size:26px}.hero-ctas,.hero-trust{flex-direction:column;align-items:center}.stats-grid,.fw-grid{grid-template-columns:1fr 1fr}.allows-grid,.kit-grid{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr;gap:26px}.footer-bottom{flex-direction:column;gap:8px;text-align:center}.modal-box{padding:26px 18px}.row2{grid-template-columns:1fr}.section{padding:68px 0}.value-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.stats-grid,.fw-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-brand">TalentiQues</span>
+      <span class="logo-kit">Kit Alternance</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#contenu">Contenu</a>
+      <a href="#pour-qui">Pour qui</a>
+      <a href="#tarif">Tarif</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-cta" onclick="openModal()">Accéder au Kit — 34&nbsp;€</button>
+    </nav>
+    <button class="mobile-toggle" id="mobileToggle" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobile()"></div>
+<nav class="mobile-menu" id="mobileMenu">
+  <a href="#contenu" onclick="closeMobile()">Contenu</a>
+  <a href="#pour-qui" onclick="closeMobile()">Pour qui</a>
+  <a href="#tarif" onclick="closeMobile()">Tarif</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <button class="nav-cta" onclick="closeMobile();openModal()">Accéder au Kit — 34&nbsp;€</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Système complet de recherche d'alternance</div>
+    <h1>Structurez votre recherche d'alternance.<br><span class="accent">Candidatez avec méthode. Décrochez votre contrat.</span></h1>
+    <p class="sub">Le Kit Alternance 90 Jours rassemble tout ce dont vous avez besoin pour organiser votre recherche, professionnaliser votre image et avancer avec une logique claire sur 90 jours.</p>
+    <div class="hero-price fade-up">
+      <div class="hp-left">
+        <div class="hp-old">Valeur du kit : 129 €</div>
+        <div class="hp-label">Paiement unique — accès immédiat</div>
+      </div>
+      <div class="hp-price">34 <span>€</span></div>
+    </div>
+    <div class="hero-ctas">
+      <button class="btn-primary" onclick="openModal()">Accéder au Kit maintenant <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M7 7h10v10"/></svg></button>
+      <a href="#contenu" class="btn-secondary">Découvrir le contenu</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Accès immédiat après paiement</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Adapté au marché français</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Paiement unique — aucun abonnement</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar"><div class="container"><div class="stats-grid">
+  <div class="stat-card fade-up"><div class="stat-val">90 jours</div><div class="stat-lbl">Plan structuré semaine par semaine</div></div>
+  <div class="stat-card fade-up"><div class="stat-val">9 modules</div><div class="stat-lbl">Guides, templates et outils concrets</div></div>
+  <div class="stat-card fade-up"><div class="stat-val">34 €</div><div class="stat-lbl">Paiement unique — accès immédiat</div></div>
+  <div class="stat-card fade-up"><div class="stat-val">100%</div><div class="stat-lbl">Adapté au marché de l'alternance en France</div></div>
+</div></div></div>
+
+<!-- APPROCHE -->
+<section class="section alt2" id="approche">
+  <div class="container">
+    <div class="approche-wrap">
+
+      <!-- LEFT : 4 étapes numérotées -->
+      <div class="approche-left">
+        <div class="approche-eyebrow">Notre approche</div>
+        <h2>Pensé pour ceux qui veulent faire les choses <em>sérieusement</em></h2>
+        <p class="approche-intro">Une recherche d'alternance efficace repose sur trois éléments : une image cohérente, une méthode claire et une exécution régulière. Le Kit vous donne les trois.</p>
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <div class="step-body"><h4>Vous savez exactement quoi faire</h4><p>Un guide stratégique clair à chaque étape de votre recherche</p></div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <div class="step-body"><h4>Vous savez quand et comment agir</h4><p>Un plan semaine par semaine sur 90 jours, sans improvisation</p></div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <div class="step-body"><h4>Vous candidatez avec méthode</h4><p>Des templates prêts à utiliser pour chaque situation</p></div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">04</div>
+            <div class="step-body"><h4>Vous pilotez votre progression</h4><p>Un système de suivi professionnel pour ne rien laisser au hasard</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT : 3 piliers TalentiQues -->
+      <div class="approche-right">
+        <div class="pillar-card">
+          <div class="pillar-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div class="pillar-body">
+            <div class="pillar-num">Pilier 01</div>
+            <h3>Image professionnelle cohérente</h3>
+            <p>CV structuré, profil LinkedIn aligné, messages qui inspirent confiance auprès des recruteurs.</p>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div class="pillar-body">
+            <div class="pillar-num">Pilier 02</div>
+            <h3>Méthode claire et structurée</h3>
+            <p>Un cadre d'action précis pour cibler, contacter, candidater et relancer avec sérieux.</p>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </div>
+          <div class="pillar-body">
+            <div class="pillar-num">Pilier 03</div>
+            <h3>Exécution régulière sur 90 jours</h3>
+            <p>Un tracker et un plan hebdomadaire pour avancer avec constance et ne jamais perdre le fil.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROBLÈME -->
+<section class="section alt" id="probleme">
+  <div class="container">
+    <div class="problem-grid">
+      <div>
+        <div class="section-eyebrow" style="text-align:left">Le vrai problème</div>
+        <h2 style="font-size:clamp(22px,2.8vw,34px);font-weight:800;color:var(--text);line-height:1.25;margin-bottom:20px;letter-spacing:-0.03em">Pourquoi beaucoup de candidats restent bloqués dans leur recherche d'alternance</h2>
+        <p style="font-size:15px;color:var(--text-sub);line-height:1.75;margin-bottom:18px">Beaucoup d'étudiants ont de la motivation, mais manquent de méthode.</p>
+        <div class="problem-items">
+          <div class="problem-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Candidatures envoyées sans ciblage précis</div>
+          <div class="problem-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>CV peu convaincant ou mal structuré pour l'alternance</div>
+          <div class="problem-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Aucune méthode pour contacter les recruteurs</div>
+          <div class="problem-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Relances oubliées, suivi inexistant</div>
+          <div class="problem-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Recherche floue, frustrante et décourageante avec le temps</div>
+        </div>
+        <div class="insight fade-up">Le problème n'est pas toujours le manque de potentiel. Souvent, c'est simplement l'absence d'un système clair.</div>
+      </div>
+      <div class="solution-grid">
+        <div class="sol-card fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><h3>Plan structuré</h3><p>90 jours organisés avec des actions claires chaque semaine</p></div>
+        <div class="sol-card fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg><h3>Templates prêts</h3><p>CV, emails, messages — tout est prêt à utiliser</p></div>
+        <div class="sol-card fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><h3>Posture recruteur</h3><p>Approcher les recruteurs avec crédibilité</p></div>
+        <div class="sol-card fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg><h3>Suivi pro</h3><p>Tracker pour piloter toutes vos candidatures</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENU DU KIT -->
+<section class="section alt2" id="contenu">
+  <div class="container">
+    <div class="section-eyebrow">Ce que vous recevez</div>
+    <h2 class="section-title">Un système complet, pas un simple pack de documents</h2>
+    <p class="section-sub">9 modules conçus pour vous aider à structurer, professionnaliser et piloter votre recherche d'alternance de A à Z.</p>
+    <div class="kit-grid">
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Guide stratégique de recherche</h3><p>Les étapes essentielles d'une recherche efficace : ciblage, organisation, posture, candidature, relance et priorités.</p></div>
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><h3>Plan d'action sur 90 jours</h3><p>Feuille de route structurée semaine par semaine pour avancer avec régularité et garder une vraie dynamique.</p></div>
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><h3>Templates CV orientés alternance</h3><p>Modèles pensés pour le marché de l'alternance en France, avec une structure claire, professionnelle et adaptée.</p></div>
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><h3>Emails de candidature prêts à utiliser</h3><p>Modèles professionnels pour répondre à une offre, envoyer en spontané ou relancer de manière sérieuse.</p></div>
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div><h3>Messages LinkedIn pour recruteurs</h3><p>Messages optimisés pour approcher les bonnes personnes avec une posture crédible, naturelle et professionnelle.</p></div>
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></div><h3>Tracker Google Sheets</h3><p>Système de suivi prêt à l'emploi pour piloter vos candidatures, relances, contacts et l'évolution de votre recherche.</p></div>
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Checklists professionnelles</h3><p>Listes de vérification simples et utiles pour ne rien oublier à chaque étape importante de votre recherche.</p></div>
+      <div class="kit-card fade-up"><div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Conseils LinkedIn, email et organisation</h3><p>Recommandations concrètes pour améliorer votre présence professionnelle et adopter une méthode plus efficace.</p></div>
+      <div class="kit-card fade-up" style="background:linear-gradient(135deg,rgba(6,131,201,0.07),rgba(6,131,201,0.02));border-color:rgba(6,131,201,0.2)">
+        <div class="kit-bonus-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:10px;height:10px"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7"/></svg> Bonus inclus</div>
+        <div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Préparation entretien alternance</h3>
+        <p>Bonus pratique pour mieux préparer vos entretiens, structurer vos réponses et arriver avec plus de clarté et de confiance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CE QUE ÇA PERMET -->
+<section class="section alt" id="permet">
+  <div class="container">
+    <div class="section-eyebrow">Ce que ce kit vous permet</div>
+    <h2 class="section-title">Ce que ce kit vous permet réellement de faire</h2>
+    <p class="section-sub">Avec le Kit Alternance 90 Jours, vous pourrez transformer une recherche désordonnée en un plan d'action concret, applicable et rassurant.</p>
+    <div class="allows-grid">
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Structurer votre recherche avec une vraie méthode</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Mieux organiser vos actions sur 90 jours</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Améliorer la qualité de vos candidatures</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Professionnaliser votre CV et vos messages</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Renforcer votre présence sur LinkedIn</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Suivre vos démarches avec plus de sérieux</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Éviter les erreurs fréquentes</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Gagner du temps et mieux organiser vos actions</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Avancer avec plus de discipline et de clarté</div>
+      <div class="allow-item fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Ne plus subir votre recherche — la piloter</div>
+    </div>
+  </div>
+</section>
+
+<!-- TARIF -->
+<section class="section alt2" id="tarif">
+  <div class="container">
+    <div class="section-eyebrow">Offre de lancement</div>
+    <h2 class="section-title">Un investissement clair pour une méthode complète</h2>
+    <p class="section-sub" style="margin-bottom:40px">Le Kit Alternance 90 Jours rassemble méthode complète, supports professionnels, outils concrets et plan d'action structuré dans une seule offre.</p>
+    <div class="pricing-center">
+      <div class="pricing-card fade-up">
+        <div class="pricing-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:11px;height:11px"><polyline points="20 6 9 17 4 12"/></svg>Accès immédiat</div>
+        <h2>Kit Alternance 90 Jours</h2>
+        <p class="psub">Système complet pour structurer et piloter votre recherche d'alternance</p>
+        <div class="price-old-l">Valeur estimée : 129 €</div>
+        <div class="price-main">34 <span>€</span></div>
+        <div class="price-note">Paiement unique — aucun abonnement — accès immédiat</div>
+        <div class="feat-list">
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Guide stratégique complet</div>
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Plan d'action 90 jours (semaine par semaine)</div>
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Templates CV orientés alternance</div>
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Emails de candidature prêts à utiliser</div>
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Messages LinkedIn pour recruteurs</div>
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tracker Google Sheets + checklists</div>
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Conseils LinkedIn, email et organisation</div>
+          <div class="feat-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Bonus préparation entretien alternance</div>
+        </div>
+        <button class="btn-big" onclick="openModal()">Je veux accéder au Kit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M7 7h10v10"/></svg></button>
+        <div class="secure-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Paiement sécurisé via PayPal — carte bancaire acceptée sans compte PayPal</div>
+      </div>
+    </div>
+    <div class="value-grid">
+      <div class="val-card fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><h3>Méthode complète</h3><p>Une logique d'ensemble et un cadre d'exécution, pas seulement des fichiers</p></div>
+      <div class="val-card fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><h3>Supports professionnels</h3><p>Des outils concrets et directement exploitables pour votre recherche</p></div>
+      <div class="val-card fade-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg><h3>Système opérationnel</h3><p>Un tracker de suivi prêt à l'emploi pour piloter toute votre recherche</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- POUR QUI -->
+<section class="section alt" id="pour-qui">
+  <div class="container">
+    <div class="section-eyebrow">À qui s'adresse ce kit</div>
+    <h2 class="section-title">Fait pour vous si vous cherchez une méthode concrète</h2>
+    <p class="section-sub">Ce kit est conçu pour les candidats qui veulent avancer seuls mais avec de vrais outils professionnels.</p>
+    <div class="fw-grid">
+      <div class="fw-card fade-up">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Ce kit est idéal si...</h3>
+        <ul class="fw-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1A7340" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vous cherchez une alternance en France</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1A7340" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vous avez besoin d'un cadre clair pour avancer</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1A7340" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vous voulez arrêter de candidater dans le désordre</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1A7340" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vous souhaitez professionnaliser votre image</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1A7340" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vous voulez gagner du temps et mieux organiser vos actions</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1A7340" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vous cherchez une solution concrète et directement applicable</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1A7340" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vous avez déjà commencé et voulez reprendre avec méthode</li>
+        </ul>
+      </div>
+      <div class="fw-card fade-up">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Ce kit n'est pas fait pour vous si...</h3>
+        <ul class="fw-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#C05000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Vous cherchez un accompagnement 100% personnalisé réalisé à votre place</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#C05000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Vous voulez une analyse individuelle complète de votre profil</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#C05000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Vous recherchez un livrable entièrement réalisé pour vous</li>
+        </ul>
+        <div class="tip-box">Dans ce cas, un accompagnement premium TalentiQues sera plus adapté. <a href="https://offerstalentiques.space">Découvrir les offres TalentiQues →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI MAINTENANT -->
+<section class="section alt2">
+  <div class="container">
+    <div class="why-now fade-up">
+      <div class="section-eyebrow">Pourquoi investir maintenant</div>
+      <h2>Le coût le plus élevé n'est pas toujours financier</h2>
+      <p>Quand on cherche une alternance, c'est souvent le temps perdu, les candidatures mal construites, le manque de suivi et les relances oubliées.</p>
+      <p>Le Kit Alternance 90 Jours vous permet de poser une base sérieuse, de reprendre le contrôle de votre recherche et d'avancer avec une méthode plus professionnelle.</p>
+      <button class="btn-primary" onclick="openModal()" style="margin:24px auto 0;display:inline-flex">Je veux accéder au Kit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M7 7h10v10"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="section-eyebrow">Questions fréquentes</div>
+    <h2 class="section-title">Tout ce que vous devez savoir</h2>
+    <p class="section-sub">Les réponses aux questions les plus courantes pour avancer avec confiance.</p>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Ce kit est-il adapté si je débute complètement ma recherche ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-ans"><div class="faq-ans-inner">Oui. Il a été conçu pour aider les candidats à poser des bases claires et à structurer leur démarche, même s'ils manquent encore d'organisation ou de méthode.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Est-ce un accompagnement personnalisé ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-ans"><div class="faq-ans-inner">Non. Il s'agit d'un kit digital autonome conçu pour vous aider à avancer par vous-même avec une méthode structurée. Si vous souhaitez un accompagnement personnalisé, découvrez les prestations premium TalentiQues sur offerstalentiques.space.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Le kit contient-il des modèles prêts à utiliser ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-ans"><div class="faq-ans-inner">Oui. Vous recevez des templates CV, des emails de candidature, des messages LinkedIn, un tracker de suivi Google Sheets, des checklists et un bonus préparation entretien — tout est prêt à personnaliser et utiliser immédiatement.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Comment est-ce que je reçois le kit après paiement ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-ans"><div class="faq-ans-inner">Après votre paiement via PayPal, vous recevez un email avec le lien d'accès à votre kit digital complet. L'accès est immédiat, 24h/24.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Est-ce adapté au marché français ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-ans"><div class="faq-ans-inner">Oui. Le kit a été entièrement pensé pour une recherche d'alternance sur le marché français, avec les codes, les attentes recruteur et les spécificités du contrat d'alternance en France.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Puis-je utiliser ce kit si j'ai déjà commencé mes candidatures ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-ans"><div class="faq-ans-inner">Oui. Le kit est aussi très utile pour reprendre votre recherche de façon plus claire, plus organisée et plus professionnelle, même si vous avez déjà envoyé des candidatures.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Que faire si je veux un accompagnement plus avancé ?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-ans"><div class="faq-ans-inner">Vous pourrez évoluer vers une prestation premium TalentiQues si vous souhaitez une optimisation personnalisée de votre CV, de votre profil LinkedIn et de votre image professionnelle globale.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container"><div class="final-cta-inner">
+    <div class="seyb">Passez à l'action</div>
+    <h2>Passez d'une recherche floue à une démarche structurée</h2>
+    <p class="sub">Le Kit Alternance 90 Jours vous aide à organiser votre recherche, améliorer vos candidatures et avancer avec méthode.</p>
+    <div class="final-price">
+      <div class="old">Valeur du kit : 129 €</div>
+      <div class="main">34 <span>€</span></div>
+      <div class="note">Paiement unique — accès immédiat</div>
+    </div>
+    <button class="btn-white" onclick="openModal()">Accéder au Kit maintenant <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M7 7h10v10"/></svg></button>
+    <p style="font-size:13px;color:rgba(255,255,255,0.4);margin-top:14px">Commencez dès aujourd'hui avec une méthode claire et professionnelle.</p>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-sec" id="contact">
+  <div class="container"><div class="contact-inner">
+    <h2>Une question ?</h2>
+    <p>Contactez-nous avant d'acheter — nous répondons rapidement.</p>
+    <div class="contact-methods">
+      <a href="#" onclick="var e='talentiques';var d='gmail.com';window.location.href='mailto:'+e+'@'+d;return false;" class="c-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>talentiques&#64;gmail.com</a>
+      <a href="https://wa.me/212663039597" class="c-method" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>+212 663 039 597</a>
+    </div>
+  </div></div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand"><div class="f-logo">TalentiQues</div><div class="f-sub">Kit Alternance 90 Jours</div><p>Le système complet pour structurer votre recherche d'alternance avec méthode, clarté et professionnalisme.</p></div>
+      <div class="footer-col"><h4>Kit</h4><a href="#contenu">Contenu du kit</a><a href="#tarif">Tarif</a><a href="#pour-qui">Pour qui</a><a href="#faq">FAQ</a></div>
+      <div class="footer-col"><h4>TalentiQues</h4><a href="https://offerstalentiques.space">Offres premium</a><a href="#contact">Contact</a><a href="https://offerstalentiques.space">Diagnostic gratuit</a></div>
+    </div>
+    <div class="footer-bottom"><span>2025 TalentiQues. Tous droits réservés.</span><span>Kit Alternance 90 Jours — France</span></div>
+  </div>
+</footer>
+
+<!-- IFRAME SALESFORCE -->
+<iframe name="kit-sf-frame" id="kit-sf-frame" style="display:none" aria-hidden="true"></iframe>
+
+<!-- MODAL FORMULAIRE -->
+<div class="modal-bd" id="kitModal">
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-close" onclick="closeModal()" aria-label="Fermer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <div class="modal-tag"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Kit Alternance 90 Jours — 34 €</div>
+    <h2 class="modal-title">Complétez votre profil pour accéder au Kit</h2>
+    <p class="modal-subtitle">Renseignez vos informations. Vous serez ensuite redirigé vers le paiement sécurisé PayPal.</p>
+    <div class="modal-hr"></div>
+
+    <form id="kit-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8" method="POST" target="kit-sf-frame">
+      <input type="hidden" name="oid" value="00DQH00000LGRD3">
+      <input type="hidden" name="retURL" value="https://www.paypal.com/ncp/payment/NJA67Z3HBVVSJ">
+      <input type="hidden" name="lead_source" value="Kit Alternance 90 Jours">
+      <input type="hidden" name="company" value="Particulier">
+      <input type="hidden" name="description" id="kit-desc" value="">
+
+      <div class="fg"><label for="k-nom">Nom complet <span class="r">*</span></label><input type="text" id="k-nom" name="last_name" class="fc" placeholder="Prénom NOM" required autocomplete="name"></div>
+
+      <div class="row2">
+        <div class="fg"><label for="k-email">E-mail <span class="r">*</span></label><input type="email" id="k-email" name="email" class="fc" placeholder="vous@email.com" required autocomplete="email"></div>
+        <div class="fg"><label for="k-phone">Téléphone / WhatsApp <span class="r">*</span></label><input type="tel" id="k-phone" name="phone" class="fc" placeholder="+33 6 00 00 00 00" required autocomplete="tel"></div>
+      </div>
+
+      <div class="row2">
+        <div class="fg"><label for="k-country">Pays <span class="r">*</span></label>
+          <select id="k-country" name="country" class="fc" required>
+            <option value="" disabled selected>Sélectionnez</option>
+            <option value="France">France</option><option value="Belgium">Belgique</option><option value="Switzerland">Suisse</option><option value="Canada">Canada</option><option value="Morocco">Maroc</option><option value="Algeria">Algérie</option><option value="Tunisia">Tunisie</option><option value="Luxembourg">Luxembourg</option><option value="Other">Autre</option>
+          </select>
+        </div>
+        <div class="fg"><label for="k-statut">Statut actuel <span class="r">*</span></label>
+          <select id="k-statut" class="fc" required>
+            <option value="" disabled selected>Sélectionnez</option>
+            <option value="Etudiant Bac+1/2">Étudiant Bac+1/2</option><option value="Etudiant Bac+3">Étudiant Bac+3</option><option value="Etudiant Bac+4/5">Étudiant Bac+4/5</option><option value="Jeune diplome">Jeune diplômé</option><option value="En reconversion">En reconversion</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="fg"><label for="k-etudes">Niveau d'études actuel <span class="r">*</span></label>
+          <select id="k-etudes" class="fc" required>
+            <option value="" disabled selected>Sélectionnez</option>
+            <option value="Bac+1">Bac+1</option><option value="Bac+2">Bac+2</option><option value="Bac+3">Bac+3 — Licence</option><option value="Bac+4">Bac+4 — Master 1</option><option value="Bac+5">Bac+5 — Master 2</option><option value="Autre">Autre</option>
+          </select>
+        </div>
+        <div class="fg"><label for="k-duree">Durée souhaitée</label>
+          <select id="k-duree" class="fc">
+            <option value="" disabled selected>Sélectionnez</option>
+            <option value="1 an">1 an</option><option value="2 ans">2 ans</option><option value="3 ans">3 ans</option><option value="Flexible">Flexible</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="fg"><label for="k-objectif">Objectif professionnel actuel <span class="r">*</span></label><input type="text" id="k-objectif" class="fc" placeholder="ex : Décrocher une alternance en master RH / marketing / finance..." required></div>
+      <div class="fg"><label for="k-poste">Poste(s) recherché(s) en alternance <span class="r">*</span></label><input type="text" id="k-poste" class="fc" placeholder="ex : Assistant RH, Chargé de communication, Analyste financier..." required></div>
+
+      <div class="row2">
+        <div class="fg"><label for="k-debut">Date de début souhaitée</label><input type="text" id="k-debut" class="fc" placeholder="ex : Septembre 2025 / Janvier 2026"></div>
+        <div class="fg"><label for="k-zone">Zone géographique ciblée</label><input type="text" id="k-zone" class="fc" placeholder="ex : Paris, Lyon, toute France"></div>
+      </div>
+
+      <div class="fg"><label for="k-ou-en">Où en êtes-vous dans votre recherche ?</label>
+        <select id="k-ou-en" class="fc">
+          <option value="" disabled selected>Sélectionnez</option>
+          <option value="Je commence ma recherche">Je commence ma recherche</option>
+          <option value="J'ai commence mais sans methode">J'ai commencé mais sans méthode claire</option>
+          <option value="J'ai envoye des candidatures sans reponse">J'ai envoyé des candidatures sans réponse</option>
+          <option value="Je veux reprendre ma recherche">Je veux reprendre avec une méthode</option>
+        </select>
+      </div>
+
+      <div class="fg"><label for="k-ameliorer">Ce que vous souhaitez améliorer en priorité</label>
+        <select id="k-ameliorer" class="fc">
+          <option value="" disabled selected>Sélectionnez</option>
+          <option value="Mon CV">Mon CV</option>
+          <option value="Ma methode de recherche">Ma méthode de recherche</option>
+          <option value="Mes candidatures et emails">Mes candidatures et emails</option>
+          <option value="Mon profil LinkedIn">Mon profil LinkedIn</option>
+          <option value="Mon organisation et suivi">Mon organisation et suivi</option>
+          <option value="Ma preparation aux entretiens">Ma préparation aux entretiens</option>
+          <option value="Tout ameliorer">Tout améliorer</option>
+        </select>
+      </div>
+
+      <button type="submit" class="modal-submit" id="kitSubmitBtn">Continuer vers le paiement sécurisé <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M7 7h10v10"/></svg></button>
+      <p class="modal-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:11px;height:11px;display:inline;vertical-align:middle;margin-right:3px"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Paiement sécurisé via PayPal — carte bancaire acceptée sans compte PayPal</p>
+    </form>
+  </div>
+</div>
+
+<script>
+function toggleMobile(){var m=document.getElementById('mobileMenu'),o=document.getElementById('mobileOverlay'),t=document.getElementById('mobileToggle');if(m.classList.contains('active')){closeMobile();}else{m.classList.add('active');o.classList.add('active');t.classList.add('open');document.body.style.overflow='hidden';}}
+function closeMobile(){document.getElementById('mobileMenu').classList.remove('active');document.getElementById('mobileOverlay').classList.remove('active');document.getElementById('mobileToggle').classList.remove('open');document.body.style.overflow='';}
+function toggleFaq(btn){var item=btn.parentElement,ans=item.querySelector('.faq-ans'),isA=item.classList.contains('active');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('active');i.querySelector('.faq-ans').style.maxHeight=null;});if(!isA){item.classList.add('active');ans.style.maxHeight=ans.scrollHeight+'px';}}
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}});});
+window.addEventListener('scroll',function(){document.getElementById('header').classList.toggle('scrolled',window.pageYOffset>80);});
+
+
+setTimeout(function(){document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible');});},1500);
+function openModal(){document.getElementById('kitModal').classList.add('active');document.body.style.overflow='hidden';document.querySelector('#kitModal .modal-box').scrollTop=0;var b=document.getElementById('kitSubmitBtn');b.disabled=false;b.innerHTML='Continuer vers le paiement sécurisé <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M7 7h10v10"/></svg>';}
+function closeModal(){document.getElementById('kitModal').classList.remove('active');document.body.style.overflow='';}
+document.getElementById('kitModal').addEventListener('click',function(e){if(e.target===this)closeModal();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+document.addEventListener('DOMContentLoaded',function(){
+  var f=document.getElementById('kit-form');
+  if(f){f.addEventListener('submit',function(){
+    var s=document.getElementById('k-statut').value,etd=document.getElementById('k-etudes').value,o=document.getElementById('k-objectif').value.trim(),p=document.getElementById('k-poste').value.trim(),db=document.getElementById('k-debut').value.trim(),du=document.getElementById('k-duree').value,z=document.getElementById('k-zone').value.trim(),ou=document.getElementById('k-ou-en').value,am=document.getElementById('k-ameliorer').value;
+    var desc='PRODUIT : Kit Alternance 90 Jours (34 EUR)\n';
+    if(s) desc+='Statut : '+s+'\n';
+    if(etd) desc+='Niveau etudes : '+etd+'\n';
+    if(o) desc+='Objectif : '+o+'\n';
+    if(p) desc+='Poste recherche : '+p+'\n';
+    if(db) desc+='Debut souhaite : '+db+'\n';
+    if(du) desc+='Duree : '+du+'\n';
+    if(z) desc+='Zone geo : '+z+'\n';
+    if(ou) desc+='Ou en est : '+ou+'\n';
+    if(am) desc+='A ameliorer : '+am;
+    document.getElementById('kit-desc').value=desc;
+    var b=document.getElementById('kitSubmitBtn');
+    if(b){b.disabled=true;b.textContent='Redirection vers PayPal...';}
+    setTimeout(function(){window.location.href='https://www.paypal.com/ncp/payment/NJA67Z3HBVVSJ';},900);
+  });}
+});
+</script>
+</body>
+</html>
